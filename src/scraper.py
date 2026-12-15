@@ -90,4 +90,5 @@ def scrape_investing(limit=200):
 def scrape_task():
     scrape_investing(limit=200)
 
-scrape_task()
+if __name__ == "__main__":
+    scrape_task()
